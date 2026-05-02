@@ -21,7 +21,7 @@ reproducible epidemiology at scale.
 
 | Repository | Topic | Status |
 |------------|-------|--------|
-| [nejm-climate-medication-jp](https://github.com/open-epi-japan/nejm-climate-medication-jp) | Climate change × medication demand in aging societies | Under review at NEJM AI |
+| nejm-climate-medication-jp | Climate change × medication demand in aging societies | In Development |
 
 ---
 
@@ -46,6 +46,9 @@ Reproducible results
 ---
 
 ## How to Use Our Frameworks
+
+> **Note:** Repositories are currently private during manuscript preparation.
+> Code will be publicly available upon paper acceptance.
 
 ```bash
 git clone https://github.com/open-epi-japan/nejm-climate-medication-jp.git
